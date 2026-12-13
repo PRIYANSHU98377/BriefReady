@@ -101,5 +101,9 @@ Third-party: Next.js, React, TypeScript, tsx (MIT). No external datasets.
 | Member | Contribution |
 |---|---|
 | Priyanshu Kumar (Team Leader) | Product plan, workflow, question logic, testing, documentation, deployment |
-| 
+| [Member 2] | [fill in] |
+| [Member 3] | [fill in] |
+| [Member 4] | [fill in] |
+
+## License
 MIT
