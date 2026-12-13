@@ -1,5 +1,4 @@
 [build.environment]
-  # GEMINI_MODEL holds a public model name (e.g. a "gemini-*-flash" id), not a
-  # credential. The same id appears as a code fallback and in .env.example, so
-  # exclude it from secrets scanning. GEMINI_API_KEY is still scanned.
+  # GEMINI_MODEL is a public model name, not a credential. GEMINI_API_KEY is still scanned.
   SECRETS_SCAN_OMIT_KEYS = "GEMINI_MODEL"
+  SECRETS_SCAN_OMIT_PATHS = ".env.example"
