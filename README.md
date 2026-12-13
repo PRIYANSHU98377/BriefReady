@@ -78,8 +78,8 @@ npm run build                  # production build check
 ```
 Without a key the app still works in offline rules mode.
 
-## Deploy (Vercel)
-Import the GitHub repo in Vercel, add environment variables `GEMINI_API_KEY` and (optionally) `GEMINI_MODEL`, then deploy. Check `/api/health` to see which engine is active.
+## Deploy (Netlify)
+Import the GitHub repo in Netlify, add environment variables `GEMINI_API_KEY` and (optionally) `GEMINI_MODEL`, then deploy. Check `/api/health` to see which engine is active.
 
 ## Responsible design
 - The model only *proposes*; code *verifies*. Unverifiable items are rejected, never shown as confirmed.
@@ -101,9 +101,7 @@ Third-party: Next.js, React, TypeScript, tsx (MIT). No external datasets.
 | Member | Contribution |
 |---|---|
 | Priyanshu Kumar (Team Leader) | Product plan, workflow, question logic, testing, documentation, deployment |
-| [Member 2] | [fill in] |
-| [Member 3] | [fill in] |
-| [Member 4] | [fill in] |
+
 
 ## License
 MIT
