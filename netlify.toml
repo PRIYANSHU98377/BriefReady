@@ -1,0 +1,4 @@
+[build.environment]
+  # GEMINI_MODEL is a public model name, not a credential. GEMINI_API_KEY is still scanned.
+  SECRETS_SCAN_OMIT_KEYS = "GEMINI_MODEL"
+  SECRETS_SCAN_OMIT_PATHS = ".env.example"
